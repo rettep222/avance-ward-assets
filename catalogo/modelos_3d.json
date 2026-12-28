@@ -1,0 +1,69 @@
+{
+  "repositorio": "rettep222/avance-ward-assets",
+  "tipo": "inventario_estatico_glb",
+  "cantidad_modelos_leidos": 2,
+  "cantidad_errores": 0,
+  "modelos": [
+    {
+      "archivo": "cyberpunk_hero.glb",
+      "bytes": 23599456,
+      "mb": 22.51,
+      "glb_version": 2,
+      "longitud_declarada_bytes": 23599456,
+      "escenas": 1,
+      "nodos": 8,
+      "mallas": 4,
+      "materiales": 1,
+      "texturas_imagen": 4,
+      "esqueletos_skins": 0,
+      "animaciones": 0,
+      "nombres_animaciones": [],
+      "nombres_nodos_muestra": [
+        "Sketchfab_model",
+        "root",
+        "GLTF_SceneRootNode",
+        "_0",
+        "Object_4",
+        "Object_5",
+        "Object_6",
+        "Object_7"
+      ],
+      "nombres_mallas": [
+        "Object_0",
+        "Object_1",
+        "Object_2",
+        "Object_3"
+      ],
+      "categoria_sugerida_por_nombre": "personaje_o_enemigo_posible",
+      "nota": "La categoría es una sugerencia automática por nombres; confirmar visualmente antes de integrar."
+    },
+    {
+      "archivo": "sci-fi_robotic_hound.glb",
+      "bytes": 6860768,
+      "mb": 6.54,
+      "glb_version": 2,
+      "longitud_declarada_bytes": 6860768,
+      "escenas": 1,
+      "nodos": 5,
+      "mallas": 1,
+      "materiales": 1,
+      "texturas_imagen": 3,
+      "esqueletos_skins": 0,
+      "animaciones": 0,
+      "nombres_animaciones": [],
+      "nombres_nodos_muestra": [
+        "Sketchfab_model",
+        "root",
+        "GLTF_SceneRootNode",
+        "tripo_node_3bf322ba-fc14-4796-9d20-fde67a0b9a2f_0",
+        "Object_4"
+      ],
+      "nombres_mallas": [
+        "Object_0"
+      ],
+      "categoria_sugerida_por_nombre": "personaje_o_enemigo_posible",
+      "nota": "La categoría es una sugerencia automática por nombres; confirmar visualmente antes de integrar."
+    }
+  ],
+  "errores": []
+}
